@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# SQLite DB
+db.sqlite3
+.env
+.env.*
